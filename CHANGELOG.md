@@ -12,4 +12,5 @@
 
 ### 新增
 
+- 迁入《价值共生营销》（定义与构建方法：身份诚实、价值先行、无感商业触点），自 quanttide-context-of-market-management 的 `essay/` 迁入，源侧不留副本
 - 仓库初始化：README、CHANGELOG 与许可
